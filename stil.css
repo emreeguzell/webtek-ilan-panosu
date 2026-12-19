@@ -108,6 +108,30 @@ section h2 {
   color: var(--ana);
 }
 
+/* Süzgeç ve arama denetimleri */
+.suzgecler {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1rem;
+  margin-block-end: 1.25rem;
+  padding: 1rem;
+  background-color: var(--yuzey);
+  border: 1px solid var(--kenarlik);
+  border-radius: var(--yaricap);
+  box-shadow: var(--golge);
+}
+
+.suzgec-alani {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.suzgec-alani label {
+  font-weight: 600;
+  color: var(--metin);
+}
+
 /* Durum mesajı */
 #durum {
   margin-block: 0 1.25rem;

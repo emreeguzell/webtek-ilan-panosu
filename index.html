@@ -22,6 +22,31 @@
   <main class="kapsayici">
     <section id="ilanlar-bolumu">
       <h2>İlanlar</h2>
+      <search class="suzgecler">
+        <div class="suzgec-alani">
+          <label for="alan">Alan</label>
+          <select id="alan" name="alan">
+            <option value="">Tüm alanlar</option>
+            <option value="on-yuz">Ön yüz</option>
+            <option value="arka-uc">Arka uç</option>
+            <option value="veri">Veri</option>
+            <option value="sistem">Sistem</option>
+          </select>
+        </div>
+
+        <div class="suzgec-alani">
+          <label for="arama">Ara (pozisyon veya firma)</label>
+          <input
+            type="search"
+            id="arama"
+            name="arama"
+            placeholder="Örn. staj, Martı…"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+          >
+        </div>
+      </search>
       <p id="durum" role="status"></p>
       <ul id="ilanlar"></ul>
     </section>
